@@ -1,1 +1,1 @@
-Welcome to the Proyecto1IF5000 wiki!
+Bienvenido a la wiki del proyecto Proyecto1IF5000!
