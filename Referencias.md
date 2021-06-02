@@ -1,0 +1,2 @@
+Biblioteca JDOM: http://www.jdom.org/
+Código de conexión con la instancia de SQL Server y la biblioteca mssql-jdbc-9.2.1: https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-ver15
