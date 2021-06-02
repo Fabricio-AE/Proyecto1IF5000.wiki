@@ -1,7 +1,7 @@
 1. Como primer paso es necesario crear la base de datos en la instancia local. Para ello es necesario ejecutar el Script que se encuentra en la carpta "SQL Server DB".
 
 Importante: Para crear la base de datos y conectarse a la instancia, es necesario
-modificar las variables que terminan en "SERVIDORSQL" en la clase de Variables que se
+modificar las variables que terminan en "SERVIDORSQL" en la clase Variables que se
 encuentra en el paquete Utility. Cada variable es necesario cambiarla según la configuración
 del servidor SQL Server en la computadora en la que se ejecuta el proyecto Servidor.
 
